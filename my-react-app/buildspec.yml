@@ -8,8 +8,8 @@ phases:
       - cd my-react-app && npm install
   build:
     commands:
-      - cd my-react-app && CI=false npm test -- --coverage
-      - cd my-react-app && npm run build
+      - CI=false npm test -- --coverage
+      - npm run build
 artifacts:
   base-directory: my-react-app/build
   files:
